@@ -1,0 +1,6 @@
+risk_id,risk,illustrative_priority,proposed_control_or_test,proposed_owner,proposed_cadence
+FL-01,Unequal access or inconsistent underwriting,High,Review decision criteria and exceptions; compare comparable applicants.,Credit + Compliance,Monthly
+FL-02,Inconsistent pricing or terms,High,Compare offers after controlling for relevant credit factors; document overrides.,Credit Risk,Quarterly
+FL-03,Adverse action notice defects,High,"Reconcile completed applications, dates, and specific decision reasons.",Servicing + Compliance,Monthly
+FL-04,Unequal servicing treatment,High,"Sample assistance, complaints, and escalation decisions for consistency.",Servicing,Quarterly
+FL-05,Weak change oversight,Medium,"Document approval, test results, and monitoring for model or policy changes.",Product + Compliance,At change

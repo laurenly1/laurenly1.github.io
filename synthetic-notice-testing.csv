@@ -1,0 +1,13 @@
+sample_id,completed_application_date,notice_sent_date,days_elapsed,specific_reason_present_and_matches_decision,result,exception
+SYN-N01,2026-10-01,2026-10-13,12,Yes,Pass,
+SYN-N02,2026-10-02,2026-10-15,13,Yes,Pass,
+SYN-N03,2026-10-03,2026-10-17,14,Yes,Pass,
+SYN-N04,2026-10-04,2026-11-07,34,Yes,Exception,Late notice
+SYN-N05,2026-10-05,2026-10-16,11,Yes,Pass,
+SYN-N06,2026-10-06,2026-10-18,12,Yes,Pass,
+SYN-N07,2026-10-07,2026-10-20,13,Yes,Pass,
+SYN-N08,2026-10-08,2026-10-22,14,Yes,Pass,
+SYN-N09,2026-10-09,2026-10-24,15,No,Exception,Reason documentation gap
+SYN-N10,2026-10-10,2026-10-21,11,Yes,Pass,
+SYN-N11,2026-10-11,2026-10-23,12,Yes,Pass,
+SYN-N12,2026-10-12,2026-10-25,13,Yes,Pass,

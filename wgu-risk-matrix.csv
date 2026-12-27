@@ -1,0 +1,4 @@
+risk,asset,vulnerability,likelihood_as_assessed,impact_as_assessed,recommended_controls
+Unauthorized remote access,VPN gateway,No MFA,High,High,MFA and access reviews; least privilege
+Water-treatment disruption,SCADA,Limited IT/OT segregation,High,Very High,IT/OT segmentation; controlled access
+Customer data theft,Billing database,No encryption at rest,Very High,High,"Encryption, RBAC, database logging"
